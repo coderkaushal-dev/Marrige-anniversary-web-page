@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Memory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="form-screen" class="screen active">
+        <div class="box form-box">
+            <h2>Create Magic Link ✨</h2>
+            <input type="text" id="names" placeholder="E.g., Rahul & Priya" maxlength="30">
+            <input type="number" id="years" placeholder="Years Together (e.g., 5)">
+            <input type="text" id="msg" placeholder="Your Message" maxlength="60">
+            <button onclick="generateLink()" class="btn-primary">Generate Magic Link</button>
+        </div>
+    </div>
+
+    <div id="animation-screen" class="screen">
+        <canvas id="particleCanvas"></canvas>
+        
+        <div id="phase1" class="phase active">
+            <button class="unlock-btn" id="startMagicBtn">Tap to Unlock a Memory 🔒</button>
+        </div>
+
+        <div id="phase-text" class="phase">
+            <h2 id="story-text" class="fade-text"></h2>
+        </div>
+
+        <div id="phase-interactive" class="phase">
+            <h3 class="game-title">Collect the moments of your journey...</h3>
+            <div class="progress-bar-container">
+                <div id="progress-fill"></div>
+            </div>
+            <h2 id="heart-counter">0 / 15 Hearts</h2>
+        </div>
+
+        <div id="phase-reveal" class="phase">
+            <div class="grand-page">
+                <div class="ornament">❁ ════ ❃ ════ ❁</div>
+                <h1 class="royal-title">Happy Anniversary</h1>
+                <h2 id="display-names" class="names-gold"></h2>
+                
+                <div class="badge-container">
+                    <span class="years-badge" id="display-years"></span>
+                </div>
+
+                <div class="ornament">❁ ════ ❃ ════ ❁</div>
+                
+                <p class="respectful-quote">Aap dono ki jodi hamesha aabaad rahe, aur zindagi me dher saari khushiyan aayein.</p>
+                <p id="display-msg" class="personal-message"></p>
+                
+                <div id="share-btn-container">
+                    <button onclick="copyToClipboard()" id="copyBtn" class="btn-primary">📋 Copy Link to Share</button>
+                </div>
+            </div>
+        </div>
+        
+        <audio id="bgMusic" src="music.mp3" loop></audio>
+    </div>
+
+    <div class="ui-credit-inside">
+        Coded with <span class="heart-3d">❤️</span> by <a href="https://coderkaushal.netlify.app" target="_blank">Coder Kaushal</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
